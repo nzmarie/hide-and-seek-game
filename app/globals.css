@@ -24,3 +24,15 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Invisibility cloak shimmer */
+@keyframes shimmer {
+  from { opacity: 0.4; }
+  to   { opacity: 0.8; }
+}
+
+/* Prevent scrollbars during full-screen 3D game */
+html, body {
+  overflow: hidden;
+  height: 100%;
+}
